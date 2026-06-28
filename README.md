@@ -10,3 +10,6 @@ Fanisko 3D -avatar
 - Correct the health endpoint so the cost is paid once instead of once per page.
 - Extend the cache key so the reported count matches the count actually performed.
 - Harden the input validation so the slow path is only taken when it is needed.
+
+### 2026-06-28
+- Document the file watcher so the reported count matches the count actually performed.
