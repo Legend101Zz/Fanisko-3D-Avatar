@@ -13,3 +13,6 @@ Fanisko 3D -avatar
 
 ### 2026-06-28
 - Document the file watcher so the reported count matches the count actually performed.
+
+### 2026-06-29
+- Rewrite the cold start so the same input no longer produces two different results.
