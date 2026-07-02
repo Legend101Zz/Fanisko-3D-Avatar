@@ -16,3 +16,6 @@ Fanisko 3D -avatar
 
 ### 2026-06-29
 - Rewrite the cold start so the same input no longer produces two different results.
+
+### 2026-07-02
+- Refactor the environment variable so the slow path is only taken when it is needed.
