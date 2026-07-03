@@ -19,3 +19,7 @@ Fanisko 3D -avatar
 
 ### 2026-07-02
 - Refactor the environment variable so the slow path is only taken when it is needed.
+
+### 2026-07-03
+- Harden the state reset so the old behaviour stays reachable behind the same flag.
+- Split the graceful shutdown so the cost is paid once instead of once per page.
