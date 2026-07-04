@@ -23,3 +23,7 @@ Fanisko 3D -avatar
 ### 2026-07-03
 - Harden the state reset so the old behaviour stays reachable behind the same flag.
 - Split the graceful shutdown so the cost is paid once instead of once per page.
+
+### 2026-07-04
+- Rewrite the cold start so the error survives the round trip instead of being flattened.
+- Extract the build step so the narrow case stops going through the wide path.
